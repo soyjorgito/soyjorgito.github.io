@@ -101,6 +101,7 @@ function SliderProyectos() {
                       src={p.url}
                       title={p.titulo}
                       loading="eager"
+                      scrolling="no"
                       className="absolute left-0 top-0 border-0"
                       style={{
                         width: "1440px",
