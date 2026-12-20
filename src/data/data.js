@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 
 export const PERFIL = {
-  nombre: "Jorge",
+  nombre: "Jorge Hernández",
   rol: "Desarrollador web full stack",
   intro:
     "Construyo sitios y aplicaciones web rápidas, claras y fáciles de mantener. Trabajo con React, Node y bases de datos.",
