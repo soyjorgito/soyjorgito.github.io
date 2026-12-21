@@ -223,7 +223,7 @@ export default function Portafolio() {
         <header className="p-border sticky top-0 z-20 border-b backdrop-blur-md"
           style={{ background: "color-mix(in srgb, var(--bg) 82%, transparent)" }}>
           <nav className="mx-auto flex max-w-5xl items-center justify-between px-5 py-4">
-            <a href="#inicio" className="p-display text-lg font-bold">{PERFIL.nombre}</a>
+            <a href="#inicio" className="p-display text-lg font-bold"><img src="./icono_web.png" alt="Icono de la web" width={40} height={40}/></a>
             <div className="flex items-center gap-6">
               <ul className="p-nav flex gap-6 text-sm font-medium">
                 {enlaces.map((l) => (
@@ -318,8 +318,7 @@ export default function Portafolio() {
         </main>
 
         <footer className="p-border p-text-soft border-t py-8 text-center text-sm">
-          © {new Date().getFullYear()} {PERFIL.nombre}
-        </footer>
+            | © {new Date().getFullYear()} - {PERFIL.nombre} |        </footer>
       </div>
 
       {/* Botón flotante de WhatsApp */}
