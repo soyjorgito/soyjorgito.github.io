@@ -243,7 +243,7 @@ export default function Portafolio() {
         </header>
 
         <main className="mx-auto max-w-5xl px-5">
-          {/* Inicio */}
+          {/* Inicio  */}
           <section id="inicio" className="py-20 md:py-28">
             <p className="p-text-soft mb-4 text-sm font-medium">{PERFIL.rol}</p>
             <h1 className="p-display max-w-6xl text-4xl font-semibold leading-[1.1] md:text-6xl">
