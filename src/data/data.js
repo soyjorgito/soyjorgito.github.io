@@ -8,7 +8,7 @@ intro: "Soy desarrollador web con formación en diseño y desarrollo de aplicaci
     "Soy programador y me gusta resolver problemas reales de negocios pequeños y medianos: desde una página que genere clientes hasta un sistema interno que ahorre horas de trabajo.",
   whatsapp: "+50488551413", // código de país + número, sin + ni espacios
   mensaje: "Hola, vi tu portafolio y me gustaría hablar de un proyecto.",
-  email: "jorgehernande_z@hotmail.com",
+  email: "soyjorgito@proton.me",
   github: "https://github.com/soyjorgito",
 //   linkedin: "https://linkedin.com/in/tuusuario",
 };
