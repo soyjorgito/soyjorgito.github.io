@@ -3,8 +3,7 @@ import { useEffect, useRef, useState } from "react";
 export const PERFIL = {
   nombre: "Jorge Hernández",
   rol: "Desarrollador web full stack",
-  intro:
-    "Construyo sitios y aplicaciones web rápidas, claras y fáciles de mantener. Trabajo con React, Node y bases de datos.",
+intro: "Soy desarrollador web con formación en diseño y desarrollo de aplicaciones web y móviles. Me especializo en la creación de soluciones digitales utilizando tecnologías como JavaScript, React, Node.js, PHP y MySQL.\n\nMe interesa la innovación tecnológica, la inteligencia artificial y el desarrollo de herramientas que permitan resolver problemas reales y mejorar procesos.\n\nMe gusta aprender, explorar nuevas tecnologías y transformar ideas en proyectos funcionales, combinando creatividad, lógica y desarrollo de software.",
   sobreMi:
     "Soy programador y me gusta resolver problemas reales de negocios pequeños y medianos: desde una página que genere clientes hasta un sistema interno que ahorre horas de trabajo.",
   whatsapp: "+50488551413", // código de país + número, sin + ni espacios
