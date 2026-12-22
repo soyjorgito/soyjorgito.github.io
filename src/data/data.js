@@ -14,7 +14,7 @@ intro: "Soy desarrollador web con formación en diseño y desarrollo de aplicaci
 };
 
 export const HABILIDADES = [
-  "React", "JavaScript", "PHP", "Tailwind CSS",
+  "React", "JavaScript", "PHP", "CSS",
   "Node.js", "PostgreSQL", "Git", "APIs REST",
 ];
 
