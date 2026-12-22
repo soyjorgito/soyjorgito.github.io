@@ -32,6 +32,25 @@
   }
 }
 
+
+.iframe-preview {
+  width: 1070px;
+  height: 1000px;
+  transform: scale(0.50);
+  transform-origin: top left;
+}
+
+
+@media (max-width: 1024px) {
+  .iframe-preview {
+    width: 1070px;
+    height: 1000px;
+    transform: scale(0.80);
+    transform-origin: top left;
+  }
+}
+
+
 @media (prefers-color-scheme: dark) {
   :root {
     --text: #9ca3af;
@@ -55,6 +74,7 @@
 body {
   margin: 0;
 }
+
 /* cambio completo 100% */
 #root {
   width: 100%;
@@ -78,20 +98,24 @@ h1 {
   font-size: 56px;
   letter-spacing: -1.68px;
   margin: 32px 0;
+
   @media (max-width: 1024px) {
     font-size: 36px;
     margin: 20px 0;
   }
 }
+
 h2 {
   font-size: 24px;
   line-height: 118%;
   letter-spacing: -0.24px;
   margin: 0 0 8px;
+
   @media (max-width: 1024px) {
     font-size: 20px;
   }
 }
+
 p {
   margin: 0;
 }

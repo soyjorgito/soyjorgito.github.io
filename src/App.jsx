@@ -102,13 +102,8 @@ function SliderProyectos() {
                       title={p.titulo}
                       loading="eager"
                       scrolling="no"
-                      className="absolute left-0 top-0 border-0"
-                      style={{
-                        width: "1440px",
-                        height: "1100px",
-                        transform: "scale(0.38)",
-                        transformOrigin: "top left",
-                      }}
+                      className="iframe-preview absolute left-0 top-0 border-0"
+
                     />
                   </div>
                   {/* <div
