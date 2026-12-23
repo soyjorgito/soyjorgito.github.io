@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { PERFIL, HABILIDADES, PROYECTOS, waLink, ESTILOS} from "./data/data.js";
+import { PERFIL, HABILIDADES, PROYECTOS, waLink, ESTILOS } from "./data/data.js";
 
 export const IconoWhatsApp = ({ className = "h-5 w-5" }) => (
   <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
@@ -94,16 +94,14 @@ function SliderProyectos() {
                 aria-hidden={!activo}
                 className="p-slide grid min-w-full md:grid-cols-2"
               >
-                <div className={`flex min-h-60 items-center justify-center overflow-hidden p-2`}>
+                <div className="flex min-h-60 items-center justify-center overflow-hidden p-2">
                   <div className="relative h-[380px] w-full overflow-hidden rounded-xl bg-white shadow-xl">
                     <iframe
                       key={`${i}-${p.url}`}
                       src={p.url}
                       title={p.titulo}
-                      loading="eager"
-                      scrolling="no"
-                      className="iframe-preview absolute left-0 top-0 border-0"
-
+                      loading="lazy"
+                      className="absolute inset-0 h-full w-full border-0"
                     />
                   </div>
                   {/* <div
@@ -218,7 +216,7 @@ export default function Portafolio() {
         <header className="p-border sticky top-0 z-20 border-b backdrop-blur-md"
           style={{ background: "color-mix(in srgb, var(--bg) 82%, transparent)" }}>
           <nav className="mx-auto flex max-w-5xl items-center justify-between px-5 py-4">
-            <a href="#inicio" className="p-display text-lg font-bold"><img src="./icono_web.png" alt="Icono de la web" width={40} height={40}/></a>
+            <a href="#inicio" className="p-display text-lg font-bold"><img src="./icono_web.png" alt="Icono de la web" width={40} height={40} /></a>
             <div className="flex items-center gap-6">
               <ul className="p-nav flex gap-6 text-sm font-medium">
                 {enlaces.map((l) => (
@@ -313,7 +311,7 @@ export default function Portafolio() {
         </main>
 
         <footer className="p-border p-text-soft border-t py-8 text-center text-sm">
-            | © {new Date().getFullYear()} - {PERFIL.nombre} |        </footer>
+          | © {new Date().getFullYear()} - {PERFIL.nombre} |        </footer>
       </div>
 
       {/* Botón flotante de WhatsApp */}
