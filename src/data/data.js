@@ -35,7 +35,7 @@ export const PROYECTOS = [
       "Página web donde se muestra servicios, sistema apartado de citas",
     stack: ["React", , "Node.js", "CSS"],
     color: "bg-sky-600",
-    url: "https://soyjorgito.github.io/clinica_dental/",
+    url: "https://soyjorgito.github.io/clinica-dental-web/",
   },
 ];
 
