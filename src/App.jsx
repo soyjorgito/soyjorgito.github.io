@@ -101,6 +101,7 @@ function SliderProyectos() {
                       src={p.url}
                       title={p.titulo}
                       loading="lazy"
+                      scrolling="no"
                       className="absolute inset-0 h-full w-full border-0"
                     />
                   </div>
