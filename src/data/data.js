@@ -30,7 +30,7 @@ export const PROYECTOS = [
     url: "https://ndbrestoration.com/",
   },
   {
-    titulo: "Sistema Clinica Dental",
+    titulo: "Web Clínica Dental",
     descripcion:
       "Página web donde se muestra servicios, sistema apartado de citas",
     stack: ["React", , "Node.js", "CSS"],
